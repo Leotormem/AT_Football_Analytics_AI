@@ -1,0 +1,36 @@
+
+[theme]
+base = "dark"
+
+# Identidade visual esportiva
+primaryColor = "#24D68A"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#172337"
+textColor = "#F3F7FC"
+
+# Tipografia
+font = "sans-serif"
+
+# Elementos da interface
+baseRadius = "lg"
+buttonRadius = "lg"
+showWidgetBorder = true
+borderColor = "#304159"
+dataframeBorderColor = "#304159"
+dataframeHeaderBackgroundColor = "#203149"
+showSidebarBorder = true
+
+# Graficos com cores consistentes
+chartCategoricalColors = [
+    "#24D68A",
+    "#53A9FF",
+    "#F4BC58",
+    "#B88AFF",
+    "#FF7D87"
+]
+
+[theme.sidebar]
+backgroundColor = "#101B2D"
+secondaryBackgroundColor = "#1B2A40"
+textColor = "#F3F7FC"
+primaryColor = "#24D68A"
