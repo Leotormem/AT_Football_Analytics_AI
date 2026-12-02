@@ -1,0 +1,13 @@
+
+statsbombpy==1.12.0
+pandas==3.1.2
+fastapi
+uvicorn
+pydantic
+langchain==1.5.2
+langchain-core
+langchain-groq==1.2.1
+langgraph
+python-dotenv==1.2.4
+streamlit
+plotly
